@@ -1,0 +1,6 @@
+{
+  "name": "BALABOOM – Кішкентай зерттеушілер әлемі",
+  "description": "2–4 жас аралығындағы балаларға арналған қазақ тіліндегі интерактивті 3D білім беру, тәжірибе және дамыту платформасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
